@@ -1,0 +1,29 @@
+name: Campus Events
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - name: Build, test rules and race on SQL Server
+        shell: powershell
+        run: .\scripts\test.ps1
+      - name: Install IIS Express if missing
+        shell: powershell
+        run: |
+          if (!(Test-Path "$env:ProgramFiles\IIS Express\iisexpress.exe")) {
+            choco install iisexpress -y --no-progress
+          }
+      - name: Web Forms browser test and video
+        shell: powershell
+        run: .\scripts\demo.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: campus-browser
+          path: recordings/*.webm
+          if-no-files-found: warn

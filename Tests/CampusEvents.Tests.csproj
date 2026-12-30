@@ -1,0 +1,33 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)'==''">Debug</Configuration>
+    <Platform Condition="'$(Platform)'==''">AnyCPU</Platform>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <LangVersion>7.3</LangVersion>
+    <ProjectGuid>{7630492A-B575-5FA7-84D4-7A207A1BCB45}</ProjectGuid>
+    <RootNamespace>CampusEvents.Tests</RootNamespace>
+    <AssemblyName>CampusEvents.Tests</AssemblyName>
+    <OutputType>Exe</OutputType>
+    <OutputPath>bin/$(Configuration)/</OutputPath>
+    <DebugSymbols Condition="'$(Configuration)'=='Debug'">true</DebugSymbols>
+    <Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Transactions" />
+    <PackageReference Include="EntityFramework" Version="6.5.1" />
+    <ProjectReference Include="..\Domain\CampusEvents.Domain.csproj"><Project>{E28EC9C1-4528-583F-9CFA-F7AB532EB07C}</Project><Name>CampusEvents.Domain</Name></ProjectReference>
+    <ProjectReference Include="..\Application\CampusEvents.Application.csproj"><Project>{0246BB77-61CA-59AB-9549-6BF8A81ECE6D}</Project><Name>CampusEvents.Application</Name></ProjectReference>
+    <ProjectReference Include="..\Infrastructure\CampusEvents.Infrastructure.csproj"><Project>{3ECA05B2-732B-5110-9EA6-E084179AF117}</Project><Name>CampusEvents.Infrastructure</Name></ProjectReference>
+    <Compile Include="Memory.cs" />
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

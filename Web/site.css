@@ -1,0 +1,75 @@
+@font-face {
+    font-family: 'B Nazanin';
+    src: url('Fonts/BNazanin.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+*{box-sizing:border-box}
+body {
+    margin: 0;
+    background: #f4f6fb;
+    color: #142747;
+    font-family: 'B Nazanin', Tahoma, sans-serif;
+    font-size: 19px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+main,nav{width:min(92%,1100px);margin:auto}
+nav,.line,.row,.person{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav{padding:1.6rem 0;gap:1.2rem;font-size:14px}
+a{color:#145793;text-decoration:none}
+a:hover{text-decoration:underline}
+.brand{font-size:18px;font-weight:bold;color:#142747;margin-left:auto}
+.brand span{color:#027567;font-size:25px;vertical-align:middle}
+header{background:radial-gradient(circle at 8% -80%,#20686d,#142747 58%);color:white;padding:clamp(20px,4vw,48px);border-radius:22px}
+header small{color:#82ebcd;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.6;margin:.5rem 0 1.5rem}
+h2{font-size:19px;line-height:1.7;margin:1.4rem 0 .6rem}
+h2 a{color:inherit}
+input,select,textarea,button,.btn{font:inherit;border:1px solid #c9d4e4;border-radius:10px;padding:.55rem .95rem;min-width:0}
+input,select,textarea{width:100%;display:block;background:white;color:#142747}
+label{display:block;font-weight:bold;margin-bottom:1.2rem}
+label input,label select,textarea{font-weight:normal;margin-top:.4rem}
+button,.btn{cursor:pointer;background:#145793;color:white;border:0;font-weight:bold}
+button:hover,.btn:hover{filter:brightness(.93)}
+button.sub{background:#e2eafa;color:#194675}
+button.danger{background:#ffedef;color:#a52a3a}
+.line input,.line label,.line select{flex:1 1 200px}
+header input[type=search]{flex:2 1 265px}
+header button{background:#82ebcd;color:#142747;min-width:115px}
+header a{color:white;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr));gap:18px;margin-top:1.4rem}
+.box{padding:clamp(18px,3vw,32px);background:white;border:1px solid #dfe5ef;border-radius:18px;box-shadow:0 6px 22px #19334d06}
+article{display:flex;flex-direction:column}
+.row,.person{justify-content:space-between;font-size:14px}
+.bottom,.person{padding-top:1rem;border-top:1px solid #e6ecf5;margin-top:auto}
+.person{padding-bottom:1rem}
+.person div{flex:1 1 250px}
+time,footer,.facts{color:#526885;font-size:14px;text-align:right}
+.tag{color:#08634b;background:#dcf7ed;padding:.25rem .8rem;border-radius:12px}
+.more{font-weight:bold}
+.notice{color:#69450b;background:#fff2cf;padding:1rem;border-radius:12px}
+.narrow,.editor{max-width:480px;margin:2rem auto}
+.editor{max-width:800px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:2rem 0}
+.facts div{background:#f4f6fb;padding:1rem;border-radius:14px}
+.facts b{display:block;color:#142747}
+.description{white-space:pre-wrap}
+footer{padding:2rem 0}
+@media(max-width:600px){nav{gap:.7rem}.brand{width:100%}.line>*{flex-basis:100%}header button{flex:1}.person{align-items:flex-start}.row{gap:8px}}
+input,
+button,
+select,
+textarea,
+option,
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'B Nazanin', Tahoma, sans-serif;
+}
+* {
+    font-family: 'B Nazanin', Tahoma, sans-serif !important;
+}
+
+body {
+    font-size: 19px !important;
+}

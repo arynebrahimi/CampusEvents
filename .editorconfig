@@ -1,0 +1,5 @@
+root = true
+[*.{cs,aspx}]
+charset = utf-8-bom
+indent_style = space
+indent_size = 4
